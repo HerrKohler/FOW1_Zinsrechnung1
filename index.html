@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Hilfekarten Aufgabe 2</title><style>
+body{font-family:Calibri,Arial,sans-serif;background:#eef3f8;color:#1b2a3a;margin:0;padding:20px}
+.page{max-width:720px;margin:0 auto}
+h1{background:#b07d00;color:#fff;padding:12px 18px;border-radius:8px;font-size:21px;margin:0 0 6px}
+.sub{font-size:14px;color:#4a5d72;margin:0 0 14px 4px}
+details{background:#fff;border:2px solid #e0a000;border-radius:10px;margin:12px 0 0;font-size:15px;line-height:1.5}
+details details{margin:14px 0 4px}
+summary{cursor:pointer;list-style:none;padding:10px 14px;display:flex;align-items:center;gap:10px;font-weight:bold;color:#7a5600;font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary .hn{background:#e0a000;color:#fff;border-radius:6px;padding:2px 10px;font-size:13px}
+summary::after{content:"▼ aufklappen";margin-left:auto;font-size:12px;font-weight:normal;color:#a07800}
+details[open]>summary::after{content:"▲ zuklappen"}
+details[open]>summary{border-bottom:1px dashed #ecd9a0}
+.in{padding:8px 16px 12px}
+ul{margin:4px 0;padding-left:20px} li{margin-bottom:6px}
+.fm{background:#fff8e1;border-radius:6px;padding:3px 10px;display:inline-block;margin:3px 0;font-size:16px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;margin-top:4px}
+th{background:#7a5600;color:#fff;padding:5px 8px;text-align:left} td{border:1px solid #ecd9a0;padding:5px 8px}
+.lock{font-size:13px;color:#8a7a50;font-style:italic;margin-top:8px}
+</style></head><body><div class="page">
+<h1>Hilfekarten zu Aufgabe 2 – Friseursalon</h1>
+<p class="sub">Öffnen Sie die Karten nacheinander. Die nächste Karte erscheint erst, wenn Sie die vorherige aufgeklappt haben.</p>
+
+<details><summary><span class="hn">Hilfe 1</span><span>Zinstage berechnen</span></summary><div class="in">
+<ul>
+<li><b>Nordbank – deutsche Methode (30/360):</b> Jeder Monat wird mit 30 Tagen angesetzt.<br>
+<span class="fm">d = Monatsdifferenz · 30 + (Endtag − Anfangstag)</span><br>
+Monatsdifferenz: Mai (5. Monat) − Januar (1. Monat).</li>
+<li><b>Sparkasse Süd – Eurozinsmethode (act/360):</b> Zählen Sie mithilfe des Kalenders die tatsächlichen Kalendertage Monat für Monat.<br>
+Der erste Tag (10.01.) wird <u>nicht</u> mitgezählt, der letzte Tag (25.05.) <u>schon</u>. Im Januar beginnen Sie also am 11.01.</li>
+<li>2028 ist ein Schaltjahr – wie viele Tage hat der Februar?</li>
+</ul>
+<p class="lock">Weiter mit Hilfe 2, wenn Sie die Zinstage haben:</p>
+
+<details><summary><span class="hn">Hilfe 2</span><span>Zinsen und Kreditkosten berechnen</span></summary><div class="in">
+Gehen Sie für jede Bank in drei Schritten vor:
+<ul>
+<li><b>Schritt 1 – Jahreszinsen:</b><br><span class="fm">Z<sub>Jahr</sub> = K · p / 100</span></li>
+<li><b>Schritt 2 – Tageszinsen und Zinsen für die Laufzeit:</b><br>
+<span class="fm">Z<sub>Tag</sub> = Z<sub>Jahr</sub> / 360</span> &nbsp;→&nbsp; <span class="fm">Z = Z<sub>Tag</sub> · d</span> &nbsp;bzw.&nbsp; <span class="fm">Z = Z<sub>Jahr</sub> / 360 · d</span><br>
+Nicht zwischendurch runden!</li>
+<li><b>Schritt 3 – einmalige Kosten addieren:</b><br><span class="fm">Kreditkosten = Z + einmalige Kosten</span><br>
+Nordbank: 1 % von 18.000 € berechnen. Sparkasse Süd: 40 €.</li>
+</ul>
+<p class="lock">Zum Kontrollieren Ihrer Zwischenergebnisse:</p>
+
+<details><summary><span class="hn">Hilfe 3a</span><span>Zwischenlösung: Zinstage</span></summary><div class="in">
+<table><tr><th></th><th>Nordbank (30/360)</th><th>Sparkasse Süd (act/360)</th></tr>
+<tr><td>d</td><td>4 · 30 + 15 = 135</td><td>21 + 29 + 31 + 30 + 25 = 136</td></tr></table>
+
+<details><summary><span class="hn">Hilfe 3b</span><span>Zwischenlösung: Z<sub>Jahr</sub> und Z<sub>Tag</sub></span></summary><div class="in">
+<table><tr><th></th><th>Nordbank</th><th>Sparkasse Süd</th></tr>
+<tr><td>Z<sub>Jahr</sub></td><td>936,00 €</td><td>1.044,00 €</td></tr>
+<tr><td>Z<sub>Tag</sub></td><td>2,60 €</td><td>2,90 €</td></tr></table>
+
+<details><summary><span class="hn">Hilfe 3c</span><span>Zwischenlösung: Z und Kreditkosten</span></summary><div class="in">
+<table><tr><th></th><th>Nordbank</th><th>Sparkasse Süd</th></tr>
+<tr><td>Z (für d Zinstage)</td><td>351,00 €</td><td>394,40 €</td></tr>
+<tr><td>Einmalige Kosten</td><td>180,00 €</td><td>40,00 €</td></tr>
+<tr><td>Gesamte Kreditkosten</td><td>531,00 €</td><td>434,40 €</td></tr></table>
+</div></details>
+</div></details>
+</div></details>
+</div></details>
+</div></details>
+</div></body></html>
